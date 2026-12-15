@@ -1,0 +1,12 @@
+tick,service,result
+1,dashboard,up
+1,game,up
+2,dashboard,down
+2,game,up
+3,dashboard,down
+3,game,up
+4,dashboard,up
+4,game,up
+5,game,up
+6,dashboard,up
+6,game,up
